@@ -1,21 +1,21 @@
 <!doctype html>
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- Drive World landing page - Copyright (C) 2026 Abdul, Hashim. See LICENSE. -->
+<!-- Rushdun landing page - Copyright (C) 2026 Abdul, Hashim. See LICENSE. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Drive World</title>
-  <meta name="description" content="Drive anywhere. Set up driving scenes, sensors and standard ADAS test scenarios, drive them from manual to fully automated, and watch vehicles and their driver-assist systems live, in the browser.">
+  <title>Rushdun</title>
+  <meta name="description" content="Rushdun, an Advanced Drive Anywhere Simulator (ADAS/AD). Set up driving scenes, sensors and standard ADAS test scenarios, drive them from manual to fully automated, and watch vehicles and their driver-assist systems live, in the browser.">
   <meta name="theme-color" content="#0a0e13" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f4f7fa" media="(prefers-color-scheme: light)">
   <meta name="color-scheme" content="dark light">
   <link rel="icon" href="icons/mark.svg" type="image/svg+xml">
   <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <meta property="og:title" content="Drive World">
-  <meta property="og:description" content="Drive anywhere. Prepare and drive scenes and ADAS tests, and watch vehicles live, in the browser.">
-  <meta property="og:image" content="https://drive-world.github.io/icons/social.png">
+  <meta property="og:title" content="Rushdun">
+  <meta property="og:description" content="Advanced Drive Anywhere Simulator (ADAS/AD). Prepare and drive scenes and ADAS tests, and watch vehicles live, in the browser.">
+  <meta property="og:image" content="https://rushdun.github.io/icons/social.png">
   <meta name="twitter:card" content="summary_large_image">
   <style>
     :root {
@@ -47,7 +47,7 @@
     .top-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--line2); border-radius: 12px; color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px; background: var(--panel); }
 
     .hero { padding: clamp(40px, 8vw, 88px) 0 clamp(28px, 5vw, 48px); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(28px, 5vw, 56px); align-items: center; }
-    h1 { font-size: clamp(40px, 7vw, 68px); line-height: 1.04; margin: 0 0 18px; letter-spacing: -1.2px; }
+    h1 { font-size: clamp(34px, 5.2vw, 58px); line-height: 1.06; margin: 0 0 18px; letter-spacing: -1.2px; }
     h1 span { background: linear-gradient(90deg, var(--teal), var(--blue)); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .lead { color: var(--muted); font-size: clamp(17px, 2.2vw, 20px); max-width: 580px; margin: 0; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
@@ -111,21 +111,21 @@
 <body>
   <a class="skip" href="#apps">Skip to the apps</a>
   <header>
-    <a class="brand" href="./"><span class="logo"><img src="icons/mark.svg" alt="" width="28" height="28"></span><span>Drive <b>World</b></span></a>
-    <a class="top-link" href="https://github.com/drive-world">GitHub</a>
+    <a class="brand" href="./"><span class="logo"><img src="icons/mark.svg" alt="" width="28" height="28"></span><span>Rush<b>dun</b></span></a>
+    <a class="top-link" href="https://github.com/rushdun">GitHub</a>
   </header>
   <main>
     <div class="hero">
       <div>
-        <h1>Drive <span>anywhere.</span></h1>
+        <h1 data-brand="tagline">Autonomous driving simulator</h1>
         <p class="lead">Set up driving scenes, sensors and standard ADAS test scenarios, drive them from manual to fully automated, and watch vehicles and their driver-assist systems live. All in the browser.</p>
         <div class="actions">
-          <a class="btn" href="https://drive-world-studio.pages.dev/">Open Prepare &amp; Drive <span class="arrow" aria-hidden="true">→</span></a>
-          <a class="btn ghost" href="https://drive-world-console.pages.dev/">Open Visualize <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn" href="https://drive-world-studio.pages.dev/">Prepare &amp; Drive <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn ghost" href="https://drive-world-console.pages.dev/">Visualize <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
       <div class="stage">
-        <img src="icons/mark.svg" alt="Drive World mark: a road leading through a globe" width="248" height="248">
+        <img src="icons/mark.svg" alt="Rushdun mark: a road leading through a globe" width="248" height="248">
         <div class="chips" aria-hidden="true"><span class="chip">SCENES</span><span class="chip">ADAS TESTS</span><span class="chip">LIVE</span></div>
       </div>
     </div>
@@ -136,21 +136,21 @@
         <h2>Prepare &amp; Drive</h2>
         <p>Set up scenes, sensors and standard ADAS test scenarios, then drive them with a keyboard, gamepad, wheel or touch, from manual to fully automated.</p>
         <ul><li>Scenes, sensors and ADAS test scenarios</li><li>Keyboard, gamepad, steering wheel or touch</li><li>From manual driving to fully automated</li></ul>
-        <a class="btn ghost" href="https://drive-world-studio.pages.dev/">Open Prepare &amp; Drive</a>
+        <a class="btn ghost" href="https://drive-world-studio.pages.dev/">Prepare &amp; Drive <span class="arrow" aria-hidden="true">→</span></a>
       </div>
       <div class="card">
         <span class="tag">live view</span>
         <h2>Visualize</h2>
         <p>Watch vehicles and their driver-assist systems live: the in-car view with its cluster, and a fleet map.</p>
         <ul><li>In-car view with the instrument cluster</li><li>Fleet map and table of every vehicle</li><li>Live data over WebSocket, ROS or Foxglove</li></ul>
-        <a class="btn ghost" href="https://drive-world-console.pages.dev/">Open Visualize</a>
+        <a class="btn ghost" href="https://drive-world-console.pages.dev/">Visualize <span class="arrow" aria-hidden="true">→</span></a>
       </div>
       <div class="card">
         <span class="tag">open source</span>
         <h2>Drive Assets</h2>
         <p>Generic vehicle models anyone can use and improve, described as simple shapes so any renderer can rebuild them.</p>
         <ul><li>Sedan, SUV, pickup, van, box truck</li><li>AGPL-3.0-or-later</li><li>Contributions welcome</li></ul>
-        <a class="btn ghost" href="https://github.com/drive-world/drive-assets">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/rushdun/drive-assets">View on GitHub</a>
       </div>
     </div>
     <h2 class="section">How it fits together</h2>
@@ -161,8 +161,9 @@
     </ol>
   </main>
   <footer>
-    Copyright © 2026 Abdul, Hashim. This page is free software under the GNU Affero General Public License, version 3 or later, and comes with no warranty. <a href="https://github.com/drive-world/drive-world.github.io">Source</a>.
+    Copyright © 2026 Abdul, Hashim. This page is free software under the GNU Affero General Public License, version 3 or later, and comes with no warranty. <a href="https://github.com/rushdun/rushdun.github.io">Source</a>.
     Prepare &amp; Drive and Visualize are proprietary. The author asks that this site and its content not be used to train AI models.
   </footer>
+  <script type="module" src="brand.js"></script>
 </body>
 </html>

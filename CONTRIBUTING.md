@@ -1,6 +1,6 @@
-# Contributing to the Drive World landing page
+# Contributing to the Rushdun landing page
 
-Thank you for helping. This is the Drive World landing page. It is licensed under AGPL-3.0-or-later; see [LICENSE](LICENSE).
+Thank you for helping. This is the Rushdun landing page. It is licensed under AGPL-3.0-or-later; see [LICENSE](LICENSE).
 
 ## Maintainer
 
@@ -19,7 +19,7 @@ If that person is the author of the pull request, the contributor with the next 
 
 ## Contributor licence agreement
 
-To keep this page usable everywhere Drive World uses it, each contribution comes with this agreement:
+To keep this page usable everywhere Rushdun uses it, each contribution comes with this agreement:
 
 1. You keep the copyright in your contribution.
 2. You grant Abdul, Hashim a perpetual, worldwide, irrevocable, royalty-free right to use, copy, modify, relicense and distribute your contribution, alone or as part of other works, including proprietary ones.

@@ -1,6 +1,8 @@
-# drive-world.github.io
+# rushdun.github.io
 
-The Drive World landing page, served by GitHub Pages at https://drive-world.github.io/.
+Autonomous driving simulator - Don't rush, deliver standards.
+
+The Rushdun landing page, served by GitHub Pages at https://rushdun.github.io/.
 
 `icons/` holds the logo mark, favicons, the organisation avatar (`org-avatar.png`, 500 × 500) and social preview images (1280 × 640) for each repository.
 
