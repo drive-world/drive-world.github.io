@@ -1,0 +1,95 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- Drive World landing page - Copyright (C) 2026 Abdul, Hashim. See LICENSE. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drive World</title>
+  <meta name="description" content="Drive anywhere. Compose driving scenes, test HMI and driver assistance, export ground truth, and stream your own systems in.">
+  <meta name="theme-color" content="#0a0e13">
+  <link rel="icon" href="icons/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta property="og:title" content="Drive World">
+  <meta property="og:description" content="Drive anywhere. Scenes, HMI, sensors and your own systems, in the browser.">
+  <meta property="og:image" content="https://drive-world.github.io/icons/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root { --bg: #0a0e13; --line: #1f2a36; --text: #e9f1f7; --muted: #8fa3b3; --teal: #2ee6d6; --blue: #3d7bff; color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(1200px 700px at 85% -10%, #12304a 0%, var(--bg) 55%) fixed; color: var(--text); font: 16px/1.55 Inter, "Segoe UI", system-ui, -apple-system, sans-serif; }
+    a { color: var(--teal); }
+    header, main, footer { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    header { display: flex; align-items: center; gap: 12px; padding-top: 28px; }
+    header b { color: var(--teal); }
+    .hero { padding: 72px 0 40px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; align-items: center; }
+    h1 { font-size: clamp(38px, 6vw, 64px); line-height: 1.05; margin: 0 0 18px; letter-spacing: -1px; }
+    h1 span { background: linear-gradient(90deg, var(--teal), var(--blue)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .lead { color: var(--muted); font-size: 19px; max-width: 560px; }
+    .road { aspect-ratio: 1; max-width: 360px; justify-self: center; filter: drop-shadow(0 20px 60px rgba(46,230,214,.18)); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 24px 0 56px; }
+    .card { border: 1px solid var(--line); border-radius: 16px; padding: 22px; background: rgba(18,26,35,.7); display: grid; gap: 10px; }
+    .card h2 { margin: 0; font-size: 20px; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    .card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+    .tag { font: 12px ui-monospace, Menlo, monospace; color: var(--teal); }
+    .btn { display: inline-block; margin-top: 6px; padding: 9px 14px; border-radius: 10px; text-decoration: none; font-weight: 600; background: linear-gradient(135deg, var(--teal), var(--blue)); color: #04101a; width: fit-content; }
+    .btn.ghost { background: transparent; border: 1px solid var(--line); color: var(--text); }
+    section h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); }
+    .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding-bottom: 56px; }
+    .flow div { border-left: 2px solid var(--teal); padding: 4px 0 4px 14px; color: var(--muted); font-size: 14px; }
+    .flow b { color: var(--text); display: block; }
+    footer { border-top: 1px solid var(--line); padding: 22px 24px 40px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 820px) { .hero, .cards, .flow { grid-template-columns: 1fr; } .road { max-width: 220px; } }
+  </style>
+</head>
+<body>
+  <header><img src="icons/mark.svg" alt="" width="30" height="30"><span>Drive <b>World</b></span></header>
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Drive <span>anywhere.</span></h1>
+        <p class="lead">Compose driving scenes, watch the HMI react, export sensor data and ground truth, and plug in your own wheel, data or controller. All in the browser.</p>
+      </div>
+      <img class="road" src="icons/mark.svg" alt="Drive World mark: a road leading through a globe">
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">scene composer</span>
+        <h2>Drive Studio</h2>
+        <p>Build highway, overpass, ramp, junction and parking scenes, play them over time, and export what a sensor would see.</p>
+        <ul><li>Camera, lidar, segmentation and depth views</li><li>Images, video, frame sequences and batches</li><li>Labels, point clouds, OpenDRIVE and OpenSCENARIO</li></ul>
+        <a class="btn" href="https://drive-world-studio.pages.dev/">Open Studio</a>
+      </div>
+      <div class="card">
+        <span class="tag">driving and HMI</span>
+        <h2>Drive Console</h2>
+        <p>Take the wheel with a keyboard, gamepad or steering wheel, and see ACC, LKA, AEB and blind-spot states on the cluster.</p>
+        <ul><li>Stream your own data over WebSocket</li><li>ROS through rosbridge, Foxglove WebSocket</li><li>Close the loop with your own controller</li></ul>
+        <a class="btn" href="https://drive-world-console.pages.dev/">Open Console</a>
+      </div>
+      <div class="card">
+        <span class="tag">open source</span>
+        <h2>Drive Assets</h2>
+        <p>Generic vehicle models anyone can use and improve, described as simple shapes so any renderer can rebuild them.</p>
+        <ul><li>Sedan, SUV, pickup, van, box truck</li><li>AGPL-3.0-or-later</li><li>Contributions welcome</li></ul>
+        <a class="btn ghost" href="https://github.com/drive-world/drive-assets">View on GitHub</a>
+      </div>
+    </div>
+    <section>
+      <h3>How it fits together</h3>
+      <div class="flow">
+        <div><b>Compose</b>Pick a scene, traffic, weather and time; the seed makes it repeatable.</div>
+        <div><b>Play</b>Traffic moves on a timeline; the HMI and assistance states follow.</div>
+        <div><b>Drive</b>Take over by hand, or let your controller drive over WebSocket.</div>
+        <div><b>Export</b>Images, video, labels and point clouds for your pipeline.</div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    Copyright © 2026 Abdul, Hashim. This page is free software under the GNU Affero General Public License, version 3 or later, and comes with no warranty. <a href="https://github.com/drive-world/drive-world.github.io">Source</a>.
+    Drive Studio and Drive Console are proprietary. The author asks that this site and its content not be used to train AI models.
+  </footer>
+</body>
+</html>
