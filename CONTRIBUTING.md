@@ -36,6 +36,6 @@ or by commenting on your first pull request: "I accept the contributor licence a
 
 This summary is not legal advice.
 
-## Author's wishes
+## Terms of use
 
-Please do not use this site or its content to train machine-learning or AI models. This is a request, not a licence term.
+The site's content and the output of the Rushdun apps are covered by the [terms of use](terms.html): using them to train, fine-tune or evaluate machine-learning or AI models, or to build datasets for them, is not permitted under the Rushdun terms of use. The terms do not limit the rights AGPL-3.0-or-later gives you in the code.

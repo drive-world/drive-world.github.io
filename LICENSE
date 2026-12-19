@@ -8,7 +8,7 @@ Reviewer:   Per-PR - by convention, the contributor with the most lines
             reviewer (see CONTRIBUTING.md). The convention shifts review
             load to whoever already has the most context.
 
-Drive World landing page
+Rushdun landing page
 Copyright (C) 2026 Abdul, Hashim
 
 This program is free software: you can redistribute it and/or modify
@@ -24,11 +24,15 @@ GNU Affero General Public License for more details.
 You should have received a copy of the GNU Affero General Public License
 along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-Network use disclosure (AGPL §13): when the Drive World landing page is
+Network use disclosure (AGPL §13): when the Rushdun landing page is
 offered to users over a network, those users must be able to receive the
 source code of the running version. The page footer shows this notice
 alongside a "Source" link that points to this repository, satisfying the
 §13 requirement at the user-facing layer.
+
+The Rushdun terms of use (terms.html) cover the content of the site and the
+output of the Rushdun apps; they add no restriction to this licence and do
+not limit the rights it gives in this program.
 
 ================================================================================
                     GNU AFFERO GENERAL PUBLIC LICENSE
