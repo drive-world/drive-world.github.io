@@ -16,7 +16,7 @@
   <a href="terms.html"><img alt="terms of use" src="https://img.shields.io/badge/terms-of%20use-ffd27a?labelColor=1c2630"></a>
 </p>
 
-**[Open the site](https://rushdun.github.io/)** · **[Prepare & Drive](https://drive-world-studio.pages.dev/)** · **[Visualize](https://drive-world-console.pages.dev/)** · **[Vehicle assets](https://github.com/rushdun/drive-assets)** · **[Terms of use](https://rushdun.github.io/terms.html)**
+**[Open the site](https://rushdun.github.io/)** · **[Prepare & Drive](https://rushdun-studio.pages.dev/)** · **[Visualize](https://rushdun-console.pages.dev/)** · **[Vehicle assets](https://github.com/rushdun/drive-assets)** · **[Terms of use](https://rushdun.github.io/terms.html)**
 
 ## What it is
 
