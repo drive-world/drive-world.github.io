@@ -26,6 +26,6 @@ The Rushdun landing page, served by GitHub Pages at https://rushdun.github.io/.
 
 ## Licence
 
-The code is licensed under AGPL-3.0-or-later; see [LICENSE](LICENSE). Copyright (C) 2026 Abdul, Hashim.
+The code is licensed under AGPL-3.0-or-later; see [LICENSE](LICENSE). Copyright (c) 2026 Hashim Abdul.
 
 The site's content and the output of the Rushdun apps are covered by the [terms of use](terms.html): using them to train, fine-tune or evaluate machine-learning or AI models, or to build datasets for them, is not permitted under the Rushdun terms of use, and screenshots, recordings, exports and other captures or shares of the apps must carry "© 2026 Abdul, Hashim. All rights reserved." and "Citation required: Rushdun, https://rushdun.github.io". The terms do not limit the rights AGPL-3.0-or-later gives you in the code.
