@@ -7,8 +7,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Rushdun</title>
   <meta name="description" content="Rushdun, an Advanced Drive Anywhere Simulator (ADAS/AD). Set up driving scenes, sensors and standard ADAS test scenarios, drive them from manual to fully automated, and watch vehicles and their driver-assist systems live, in the browser.">
-  <meta name="theme-color" content="#0a0e13" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f4f7fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
   <meta name="color-scheme" content="dark light">
   <link rel="icon" href="icons/mark.svg" type="image/svg+xml">
   <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
@@ -17,96 +17,7 @@
   <meta property="og:description" content="Advanced Drive Anywhere Simulator (ADAS/AD). Prepare and drive scenes and ADAS tests, and watch vehicles live, in the browser.">
   <meta property="og:image" content="https://rushdun.github.io/icons/social.png">
   <meta name="twitter:card" content="summary_large_image">
-  <style>
-    :root {
-      --bg: #0a0e13; --bg2: #0e141b; --glow: #12304a; --panel: rgba(18, 26, 35, .72); --panel-solid: #121a23; --line: #1f2a36; --line2: #2a3846;
-      --text: #e9f1f7; --muted: #93a6b6; --teal: #2ee6d6; --blue: #3d7bff; --link: #2ee6d6; --on-accent: #04101a;
-      --shadow: 0 18px 50px rgba(0, 0, 0, .35); --tile: #0b1117;
-      --pad-l: max(20px, env(safe-area-inset-left)); --pad-r: max(20px, env(safe-area-inset-right));
-      color-scheme: dark light;
-    }
-    @media (prefers-color-scheme: light) {
-      :root { --bg: #f4f7fa; --bg2: #eaf0f5; --glow: #cfeef0; --panel: rgba(255, 255, 255, .86); --panel-solid: #ffffff; --line: #d7e0e8; --line2: #c3cfda;
-        --text: #0d1620; --muted: #4c5f70; --link: #087a73; --shadow: 0 14px 40px rgba(16, 38, 58, .12); }
-    }
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-    body { margin: 0; min-height: 100vh; background: radial-gradient(1100px 680px at 88% -12%, var(--glow) 0%, var(--bg) 58%) fixed, var(--bg); color: var(--text);
-      font: 16px/1.55 Inter, "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
-    a { color: var(--link); text-underline-offset: 3px; }
-    :focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 6px; }
-    .skip { position: absolute; left: var(--pad-l); top: -60px; padding: 10px 14px; background: var(--panel-solid); border: 1px solid var(--line2); border-radius: 10px; z-index: 2; }
-    .skip:focus { top: max(12px, env(safe-area-inset-top)); }
-    header, main, footer { max-width: 1120px; margin: 0 auto; padding-left: var(--pad-l); padding-right: var(--pad-r); }
-
-    header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: max(22px, env(safe-area-inset-top)); }
-    .brand { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: var(--text); text-decoration: none; font-size: 18px; font-weight: 650; letter-spacing: .2px; }
-    .brand b { color: var(--link); }
-    .logo { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--tile); border: 1px solid var(--line2); }
-    .logo img { width: 28px; height: 28px; }
-    .top-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--line2); border-radius: 12px; color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px; background: var(--panel); }
-
-    .hero { padding: clamp(40px, 8vw, 88px) 0 clamp(28px, 5vw, 48px); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(28px, 5vw, 56px); align-items: center; }
-    h1 { font-size: clamp(34px, 5.2vw, 58px); line-height: 1.06; margin: 0 0 18px; letter-spacing: -1.2px; }
-    h1 span { background: linear-gradient(90deg, var(--teal), var(--blue)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .lead { color: var(--muted); font-size: clamp(17px, 2.2vw, 20px); max-width: 580px; margin: 0; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 12px; text-decoration: none; font-weight: 650; font-size: 16px;
-      background: linear-gradient(135deg, var(--teal), var(--blue)); color: var(--on-accent); width: fit-content; border: 1px solid transparent; transition: filter .15s ease, transform .15s ease; }
-    .btn:hover { filter: brightness(1.08); }
-    .btn:active { transform: translateY(1px); }
-    .btn.ghost { background: var(--panel); border-color: var(--line2); color: var(--text); }
-    .btn .arrow { font-weight: 400; }
-
-    .stage { position: relative; justify-self: center; width: min(100%, 400px); aspect-ratio: 1; border-radius: 28px; border: 1px solid var(--line2);
-      background: radial-gradient(70% 70% at 50% 40%, #13283a 0%, #0b1117 72%); box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, .04); display: grid; place-items: center; overflow: hidden; }
-    .stage::after { content: ""; position: absolute; inset: 14px; border-radius: 18px; border: 1px dashed rgba(46, 230, 214, .18); pointer-events: none; }
-    .stage img { width: 62%; height: auto; filter: drop-shadow(0 18px 50px rgba(46, 230, 214, .22)); }
-    .stage .chips { position: absolute; left: 0; right: 0; bottom: 26px; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; padding: 0 18px; }
-    .chip { font: 600 12px/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: .4px; color: #cfe9ef; background: rgba(7, 11, 17, .78); border: 1px solid #2a3846; border-radius: 999px; padding: 7px 10px; }
-
-    h2.section { font-size: 13px; text-transform: uppercase; letter-spacing: 1.4px; color: var(--muted); margin: 0 0 16px; font-weight: 650; }
-    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; padding: 8px 0 56px; }
-    .card { border: 1px solid var(--line); border-radius: 18px; padding: 24px; background: var(--panel); display: flex; flex-direction: column; align-items: flex-start; gap: 12px; box-shadow: var(--shadow); }
-    .card h2 { margin: 0; font-size: 21px; letter-spacing: -.2px; }
-    .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
-    .card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14.5px; display: grid; gap: 4px; }
-    .card .btn { margin-top: auto; }
-    .card ul { margin-bottom: 6px; }
-    .tag { font: 12px ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--link); letter-spacing: .3px; }
-
-    .flow { list-style: none; margin: 0; padding: 0 0 64px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; counter-reset: step; }
-    .flow li { counter-increment: step; border: 1px solid var(--line); border-radius: 16px; padding: 18px 18px 18px 64px; position: relative; color: var(--muted); font-size: 15px; background: var(--panel); }
-    .flow li::before { content: counter(step); position: absolute; left: 18px; top: 18px; width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center;
-      font: 700 15px ui-monospace, Menlo, monospace; color: var(--on-accent); background: linear-gradient(135deg, var(--teal), var(--blue)); }
-    .flow b { color: var(--text); display: block; font-size: 16px; margin-bottom: 2px; }
-
-    footer { border-top: 1px solid var(--line); padding-top: 22px; padding-bottom: max(40px, calc(20px + env(safe-area-inset-bottom))); color: var(--muted); font-size: 13.5px; }
-    footer a { display: inline-block; padding: 12px 0; margin: -12px 0; }
-
-    @media (max-width: 960px) {
-      .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .cards .card:last-child { grid-column: 1 / -1; }
-    }
-    @media (max-width: 760px) {
-      .hero { grid-template-columns: 1fr; }
-      .stage { width: min(100%, 260px); order: -1; border-radius: 24px; }
-      .cards, .flow { grid-template-columns: 1fr; }
-      .cards .card:last-child { grid-column: auto; }
-      .actions .btn { flex: 1 1 220px; }
-      .card .btn { width: 100%; }
-    }
-    @media (max-width: 420px) {
-      .top-link { padding: 0 12px; }
-      .card { padding: 20px; }
-      .stage .chips { bottom: 18px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition: none !important; animation: none !important; }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#apps">Skip to the apps</a>
