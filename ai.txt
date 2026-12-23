@@ -3,7 +3,7 @@
 # the Rushdun apps, or using them to train, fine-tune or evaluate
 # machine-learning or AI models or to build datasets for them, is not
 # permitted under the Rushdun terms of use without the copyright holder's
-# written permission: https://rushdun.github.io/terms.html
+# written permission: https://rushdun-home.pages.dev/terms.html
 # The code of this site is free software under AGPL-3.0-or-later; the terms
 # do not limit the rights that licence gives in the code.
 User-Agent: *
