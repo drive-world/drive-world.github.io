@@ -1,131 +1,15 @@
 <!doctype html>
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
-<!-- Rushdun landing page - Copyright (C) 2026 Abdul, Hashim. See LICENSE. -->
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Rushdun</title>
-  <meta name="description" content="Rushdun, an Advanced Drive Anywhere Simulator (ADAS/AD). Set up driving scenes, sensors and standard ADAS test scenarios, drive them or any place on Earth from manual to fully automated, and watch vehicles and their driver-assist systems live, in the browser.">
-  <meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="color-scheme" content="dark light">
-  <link rel="icon" href="icons/mark.svg" type="image/svg+xml">
-  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <meta property="og:title" content="Rushdun">
-  <meta property="og:description" content="Advanced Drive Anywhere Simulator (ADAS/AD). Prepare and drive scenes and ADAS tests, and watch vehicles live, in the browser.">
-  <meta property="og:image" content="https://rushdun-home.pages.dev/icons/social.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://rushdun.pages.dev/">
+<link rel="canonical" href="https://rushdun.pages.dev/">
+<title>Rushdun has moved</title>
+<script>location.replace('https://rushdun.pages.dev' + location.pathname + location.search + location.hash);</script>
 </head>
 <body>
-  <a class="skip" href="#apps">Skip to the apps</a>
-  <header>
-    <a class="brand" href="./"><span class="logo"><img src="icons/mark.svg" alt="" width="24" height="24"></span><span>Rush<b>dun</b></span></a>
-    <a class="top-link" href="https://github.com/rushdun">GitHub</a>
-  </header>
-  <main>
-    <section class="hero">
-      <h1 data-brand="tagline">Autonomous driving simulator</h1>
-      <p class="lead">Set up driving scenes, sensors and standard ADAS test scenarios, drive them from manual to fully automated, and watch vehicles and their driver-assist systems live. All in the browser.</p>
-      <div class="scene" id="scene">
-<svg class="art" viewBox="240 250 1120 630" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A car from behind on a straight road, lane dashes receding into fog" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-top)"/><stop offset="1" stop-color="var(--sky-hor)"/></linearGradient>
-    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--road-far)"/><stop offset="1" stop-color="var(--road-near)"/></linearGradient>
-    <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky-hor)" stop-opacity="0"/><stop offset=".42" stop-color="var(--sky-hor)" stop-opacity=".96"/><stop offset=".58" stop-color="var(--sky-hor)" stop-opacity=".9"/><stop offset="1" stop-color="var(--sky-hor)" stop-opacity="0"/></linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--glass-a)"/><stop offset="1" stop-color="var(--glass-b)"/></linearGradient>
-    <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="var(--glow)" stop-opacity=".55"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>
-    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
-    <filter id="soft2" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
-  </defs>
-  <rect width="1600" height="900" fill="url(#sky)"/>
-  <path d="M0 430 L0 395 Q120 372 260 392 T520 384 T800 396 T1080 382 T1340 392 T1600 380 L1600 430Z" fill="var(--hills)"/>
-  <rect y="428" width="1600" height="472" fill="var(--ground)"/>
-  <path d="M770.0 430 L830.0 430 L1550.0 900 L50.0 900Z" fill="url(#road)"/>
-  <path d="M772.4 430 L95.0 900" stroke="var(--edge)" stroke-width="5" fill="none"/>
-  <path d="M827.6 430 L1505.0 900" stroke="var(--edge)" stroke-width="5" fill="none"/>
-  <path d="M544.2 900.0L555.8 900.0L639.2 733.2L631.1 733.2ZM1044.2 900.0L1055.8 900.0L968.9 733.2L960.8 733.2ZM672.5 653.8L678.9 653.8L702.1 607.4L696.7 607.4ZM921.1 653.8L927.5 653.8L903.3 607.4L897.9 607.4ZM712.6 576.9L717.4 576.9L728.1 555.3L723.9 555.3ZM882.6 576.9L887.4 576.9L876.1 555.3L871.9 555.3ZM732.2 539.3L736.1 539.3L742.3 526.9L738.7 526.9ZM863.9 539.3L867.8 539.3L861.3 526.9L857.7 526.9ZM743.8 517.0L747.3 517.0L751.3 509.0L748.0 509.0ZM852.7 517.0L856.2 517.0L852.0 509.0L848.7 509.0ZM751.5 502.3L754.6 502.3L757.5 496.7L754.4 496.7ZM845.4 502.3L848.5 502.3L845.6 496.7L842.5 496.7ZM757.0 491.8L759.9 491.8L762.0 487.7L759.1 487.7ZM840.1 491.8L843.0 491.8L840.9 487.7L838.0 487.7ZM761.0 484.0L763.8 484.0L765.4 480.8L762.7 480.8ZM836.2 484.0L839.0 484.0L837.3 480.8L834.6 480.8ZM764.2 478.0L766.8 478.0L768.1 475.4L765.5 475.4ZM833.2 478.0L835.8 478.0L834.5 475.4L831.9 475.4ZM766.7 473.1L769.2 473.1L770.3 471.0L767.8 471.0ZM830.8 473.1L833.3 473.1L832.2 471.0L829.7 471.0ZM768.8 469.2L771.2 469.2L772.1 467.5L769.7 467.5ZM828.8 469.2L831.2 469.2L830.3 467.5L827.9 467.5ZM770.5 465.9L772.9 465.9L773.6 464.4L771.3 464.4ZM827.1 465.9L829.5 465.9L828.7 464.4L826.4 464.4ZM771.9 463.1L774.3 463.1L774.9 461.9L772.6 461.9ZM825.7 463.1L828.1 463.1L827.4 461.9L825.1 461.9ZM773.2 460.7L775.4 460.7L776.0 459.7L773.7 459.7ZM824.6 460.7L826.8 460.7L826.3 459.7L824.0 459.7Z" fill="var(--dash)"/>
-  <rect y="360" width="1600" height="300" fill="url(#fog)"/>
-  <ellipse cx="800" cy="796" rx="190" ry="16" fill="var(--shadow)" filter="url(#soft)"/>
-  <ellipse cx="800" cy="700" rx="330" ry="120" fill="url(#halo)"/>
-  <rect x="676" y="750" width="46" height="44" rx="10" fill="var(--tyre)"/>
-  <rect x="878" y="750" width="46" height="44" rx="10" fill="var(--tyre)"/>
-  <path d="M708 652 L736 572 Q740 562 752 562 L848 562 Q860 562 864 572 L892 652Z" fill="var(--car-2)"/>
-  <path d="M728 646 L750 584 Q752 578 760 578 L840 578 Q848 578 850 584 L872 646Z" fill="url(#glass)"/>
-  <rect x="668" y="640" width="264" height="124" rx="38" fill="var(--car)"/>
-  <path d="M690 646 Q800 634 910 646" stroke="var(--hi)" stroke-width="2" fill="none" stroke-linecap="round"/>
-  <rect x="690" y="728" width="220" height="22" rx="11" fill="var(--car-2)"/>
-  <rect x="772" y="732" width="56" height="14" rx="4" fill="var(--plate)"/>
-  <rect x="684" y="668" width="232" height="9" rx="4.5" fill="var(--glow)" filter="url(#soft)" opacity=".9"/>
-  <rect x="684" y="668" width="232" height="6" rx="3" fill="var(--glow-core)"/>
-  <rect x="682" y="684" width="34" height="14" rx="7" fill="var(--glow)" filter="url(#soft2)"/>
-  <rect x="884" y="684" width="34" height="14" rx="7" fill="var(--glow)" filter="url(#soft2)"/>
-  <rect x="684" y="686" width="30" height="9" rx="4.5" fill="var(--glow-core)"/>
-  <rect x="886" y="686" width="30" height="9" rx="4.5" fill="var(--glow-core)"/>
-</svg>
-      </div>
-      <div class="actions">
-        <a class="btn" href="https://rushdun.pages.dev/">Prepare &amp; Drive</a>
-        <a class="btn ghost" href="https://rushdun-console.pages.dev/">Visualize</a>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="apps">
-      <h2 class="label" id="apps">Apps</h2>
-      <div class="tray rows">
-        <article class="row">
-          <span class="idx">[01]</span>
-          <div class="head"><h3>Prepare &amp; Drive</h3><p class="tag">Prepare and drive</p></div>
-          <div class="body">
-            <p>Set up scenes, sensors and standard ADAS test scenarios, then drive them with a keyboard, gamepad, wheel or touch, from manual to fully automated. Or pick any place on Earth and drive its real streets.</p>
-            <ul><li>Scenes, sensors and ADAS test scenarios</li><li>World map: real streets, buildings and speed limits from OpenStreetMap, loading ahead as you drive</li><li>Keyboard, gamepad, steering wheel or touch</li><li>From manual driving to fully automated</li></ul>
-            <a class="btn ghost" href="https://rushdun.pages.dev/">Prepare &amp; Drive</a>
-          </div>
-        </article>
-        <article class="row">
-          <span class="idx">[02]</span>
-          <div class="head"><h3>Visualize</h3><p class="tag">Live view</p></div>
-          <div class="body">
-            <p>Watch vehicles and their driver-assist systems live: the in-car view with its cluster, and a fleet map.</p>
-            <ul><li>In-car view with the instrument cluster</li><li>Fleet map and table of every vehicle</li><li>Live data over WebSocket, ROS or Foxglove</li></ul>
-            <a class="btn ghost" href="https://rushdun-console.pages.dev/">Visualize</a>
-          </div>
-        </article>
-        <article class="row">
-          <span class="idx">[03]</span>
-          <div class="head"><h3>Drive Assets</h3><p class="tag">Open source</p></div>
-          <div class="body">
-            <p>Generic vehicle models anyone can use and improve, described as simple shapes so any renderer can rebuild them, and glTF vehicle and people models from free packs.</p>
-            <ul><li>Sedan, SUV, pickup, van, box truck</li><li>Cars, SUVs, pickups, a van, trucks, emergency vehicles, a motorcycle and a pedestrian in glTF, each under its own CC0 or CC BY licence (<a href="https://github.com/rushdun/open-integration/blob/main/CREDITS.md">credits</a>)</li><li>AGPL-3.0-or-later for the rest</li><li>Contributions welcome</li></ul>
-            <a class="btn ghost" href="https://github.com/rushdun/open-integration">View on GitHub</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="block" aria-label="In numbers">
-      <dl class="metrics">
-        <div><dt>Generic vehicle models</dt><dd>5</dd></div>
-        <div><dt>Ways to drive</dt><dd>4</dd></div>
-        <div><dt>Live data protocols</dt><dd>3</dd></div>
-      </dl>
-    </section>
-
-    <section class="block" aria-labelledby="how">
-      <h2 class="label" id="how">How it works</h2>
-      <ol class="flow tray">
-        <li><b>Prepare</b>Pick a scene, sensors and an ADAS test scenario, or a place on the world map; the seed makes scenes repeatable.</li>
-        <li><b>Drive</b>Drive by hand with a keyboard, gamepad, wheel or touch, or hand over to automation.</li>
-        <li><b>Visualize</b>Watch each vehicle in the car and every vehicle on the fleet map, live.</li>
-      </ol>
-    </section>
-  </main>
-  <footer>
-    Copyright (c) 2026 Hashim Abdul. Cite as: Abdul, Hashim. (2026). Rushdun: An interactive road game simulator in real cities [Computer software]. This page is free software under the GNU Affero General Public License, version 3 or later, and comes with no warranty. <a href="https://github.com/rushdun/rushdun-home">Source</a>.
-    Prepare &amp; Drive and Visualize are proprietary. Map data © OpenStreetMap contributors (ODbL). Vehicle and people models by Kay Lousberg (CC0), Kenney (CC0) and Luciano Muñoz, GDQuest and contributors (CC BY 4.0); see the <a href="https://github.com/rushdun/open-integration/blob/main/CREDITS.md">credits</a>. <a href="terms.html">Terms of use</a>: using this site, its content or the apps' output to train machine-learning or AI models is not permitted under the Rushdun terms of use, and captures and shares of the apps carry "Citation required: Rushdun, https://rushdun-home.pages.dev".
-  </footer>
-  <script type="module" src="brand.js"></script>
+<p>Rushdun is now at <a href="https://rushdun.pages.dev/">https://rushdun.pages.dev/</a>.</p>
 </body>
 </html>

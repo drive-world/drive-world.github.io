@@ -5,7 +5,7 @@ title: "Rushdun: An interactive road game simulator in real cities"
 authors:
   - family-names: Abdul
     given-names: Hashim
-url: "https://rushdun-home.pages.dev"
+url: "https://rushdun.pages.dev"
 repository-code: "https://github.com/rushdun/rushdun-home"
 license: AGPL-3.0-or-later
 preferred-citation:
@@ -14,4 +14,4 @@ preferred-citation:
   authors:
     - name: "Abdul, Hashim"
   year: 2026
-  url: "https://rushdun-home.pages.dev"
+  url: "https://rushdun.pages.dev"

@@ -1,4 +1,4 @@
-# Collecting this site with AI and machine-learning crawlers and agents, or using its content to train machine-learning or AI models, is not permitted under the Rushdun terms of use: https://rushdun-home.pages.dev/terms.html
+# Collecting this site with AI and machine-learning crawlers and agents, or using its content to train machine-learning or AI models, is not permitted under the Rushdun terms of use: https://rushdun.pages.dev/terms.html
 User-agent: GPTBot
 Disallow: /
 User-agent: ChatGPT-User
