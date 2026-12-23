@@ -6,12 +6,12 @@
   </picture>
 </p>
 
-# rushdun-home
+# rushdun.github.io
 
 **Advanced Drive Anywhere Simulator (ADAS/AD)** · Autonomous driving simulator - Don't rush, deliver standards.
 
 <p>
-  <a href="https://rushdun.pages.dev/"><img alt="site: rushdun-home.pages.dev" src="https://img.shields.io/badge/site-rushdun--home.pages.dev-5fa8ff?labelColor=1c2630"></a>
+  <a href="https://rushdun.pages.dev/"><img alt="site: rushdun.pages.dev" src="https://img.shields.io/badge/site-rushdun.pages.dev-5fa8ff?labelColor=1c2630"></a>
   <a href="LICENSE"><img alt="licence: AGPL-3.0-or-later" src="https://img.shields.io/badge/licence-AGPL--3.0--or--later-2ee6d6?labelColor=1c2630"></a>
   <a href="terms.html"><img alt="terms of use" src="https://img.shields.io/badge/terms-of%20use-ffd27a?labelColor=1c2630"></a>
 </p>

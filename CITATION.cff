@@ -6,7 +6,7 @@ authors:
   - family-names: Abdul
     given-names: Hashim
 url: "https://rushdun.pages.dev"
-repository-code: "https://github.com/rushdun/rushdun-home"
+repository-code: "https://github.com/rushdun/rushdun.github.io"
 license: AGPL-3.0-or-later
 preferred-citation:
   type: software
